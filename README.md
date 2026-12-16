@@ -1,4 +1,4 @@
-# Nom du projet
+# Laboratoire d'Infrastructure Sécurisée
 
 - Documentation en cours de rédaction
 
